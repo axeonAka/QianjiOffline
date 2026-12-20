@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">钱迹纯离线 (Qianji Offline)</string>
+    <string name="xposed_desc">剥离钱迹云同步、消除断网报错弹窗、修复无手续费转账/还款余额 Bug，并将资产/分类/图标等管理操作本地化（仅限钱迹 4.7.0b2 / 1285）。</string>
+</resources>
